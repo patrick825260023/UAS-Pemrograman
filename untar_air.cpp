@@ -1,11 +1,3 @@
-// ==========================================================
-//  SISTEM PEMESANAN KURSI PESAWAT - UNTAR AIR
-//  Mata Kuliah : Pemrograman 1
-//  Fitur       : denah kursi, cari kursi, pesan (+bagasi), batal,
-//                rekomendasi, struk, statistik & pendapatan,
-//                reset (admin), keluar
-//  File data   : Kursi.txt, Harga.txt, Bagasi.txt
-// ==========================================================
 #include <iostream>
 #include <fstream>
 #include <sstream>

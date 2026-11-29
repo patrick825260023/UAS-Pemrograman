@@ -36,8 +36,8 @@ const int    BARIS_AKHIR[3] = {2, 5, 15};
 const string KUNCI_BAGASI[3] = {"A", "B", "C"};
 const string KET_BAGASI[3]   = {"0-5 kg", ">5-10 kg", ">10-20 kg"};
 
-const string ADMIN_USER = "admin";
-const string ADMIN_PASS = "admin123";
+const string ADMIN_USER = "adminUNTAR";
+const string ADMIN_PASS = "adminAIR";
 
 int  hargaKelas[3]  = {1500000, 1000000, 600000};   // diisi ulang dari Harga.txt
 int  hargaBagasi[3] = {100000, 175000, 300000};     // diisi ulang dari Bagasi.txt
